@@ -1,0 +1,103 @@
+@keyframes changecolors {
+    from
+    {
+        background-color: red;
+    }
+    to
+    {
+        background-color: yellow;
+
+    }
+}
+
+#box{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 2px solid black;
+    animation-name: changecolors;
+    animation-duration: 2s;
+    position: relative;
+    animation-iteration-count: infinite;
+    margin-bottom: 50px;
+}
+
+
+@keyframes movebox {
+    0%{
+        background-color: red;
+        left: 0px;
+        top:0px;
+    }
+    25%{
+        background-color: yellow;
+        left: 400px;
+        top:0px;
+    }
+    50%{
+        background-color: green;
+        left: 400px;
+        top:400px;
+    }
+    75%{
+        background-color: blue;
+        left: 0px;
+        top:400px;
+    
+    }
+    100%{
+        background-color: pink;
+        left: 0px;
+        top:0px;
+    }
+}
+#box2{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border-radius: 10%;
+    border: 2px solid black;
+    animation-name: movebox;
+    animation-duration: 4s;
+    position: relative;
+    animation-iteration-count: infinite;
+    margin-bottom: 450px;
+}
+
+@keyframes circlemove{
+    0%{
+        background-color:pink;
+        top:0px;
+        animation-timing-function: ease-in;
+    }
+    50%{
+        top:350px;
+        transform: rotate(360deg);
+        animation-timing-function:ease-out;
+    }
+    100%{
+        top:0px;
+        transform: rotate(-360deg);
+    }
+}
+
+#circle{
+    border:2px solid black;
+    height: 500px;
+    width: 500px;
+    background:rgb(252, 252, 135);
+}
+#circle1{
+    border: 2px solid black;
+    border-radius:50%;
+    height: 150px;
+    width: 150px;
+    margin-left:160px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    animation-name: circlemove;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}

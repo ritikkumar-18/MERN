@@ -10,6 +10,3 @@ console.log(a+b);
   console.error("hello error");
   console.groupEnd()
  
-
-
-// console.log("Badmash hai ji")

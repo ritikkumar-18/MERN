@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Events(Internal Events)</h1>
+
+    <button onclick="alert('Button clicked')"> Click me</button>
+
+    <button onclick="handleclick()">testing</button>
+
+    <div id='display' onclick="handle()">
+        click me    
+
+    </div>
+
+    <script>
+        function handleclick()
+        {
+            alert('Button');
+        }  
+        
+        function handle(){
+            const box=document.getElementById('display');
+            box.innerHTML="Hello World";
+            const arr=document.getElementsByTagName('body')
+            arr[0].style.backgroundColor='aqua'
+        }
+
+        
+        </script>
+</body>
+</html>
